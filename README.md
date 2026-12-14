@@ -18,6 +18,13 @@ My objective is to develop advanced technical expertise through recognised quali
 | Cybersecurity | Information Security, Network Security |
 | Research & Development | Technical Research, Innovation |
 
+## Education
+
+| Degree | Institution | Period | Details |
+|---|---|---|---|
+| MSc Computer Engineering (in progress) | Near East University | 2026 – present | |
+| [Bachelor of Information Technology](bachelors-degree/) | Sombridge University | 2021 – 2024 | GPA 3.5 · [Degree certificate & transcript](bachelors-degree/) |
+
 ## Certifications
 
 | Area | Certificates |
