@@ -44,9 +44,9 @@ I believe professional development should extend beyond certificates into practi
 
 Explore my technical projects:
 
-- [PyCacheLab](https://github.com/Blessed4rea1/PyCacheLab)
-- ALIA – Personal AI Assistant (repository link to be added)
-- NOVA-VIDEO-STUDIO – AI Video Automation (repository link to be added)
+- [PyCacheLab](https://github.com/Blessed4rea1/PyCacheLab) – Cache simulator in Python and C, with Docker and a CI/CD pipeline
+- [NOVA-VIDEO-STUDIO](https://github.com/Blessed4rea1/NOVA-VIDEO-STUDIO) – AI video automation (Python, FFmpeg)
+- [novalinksmedia.com](https://novalinksmedia.com) – Company website, front end and back end developed
 
 ## Professional Development Philosophy
 
