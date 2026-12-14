@@ -20,7 +20,15 @@ My objective is to develop advanced technical expertise through recognised quali
 
 ## Certifications
 
-*Verified credentials and certificates will be documented here.*
+| Area | Certificates |
+|---|---|
+| [Artificial Intelligence](artificial-intelligence/) | AI Literacy (IBM SkillsBuild), Introduction to Modern AI (Cisco) |
+| [Cloud Computing](cloud-computing/) | Cloud Computing Fundamentals (IBM SkillsBuild) |
+| [Data Science](data-science/) | Introduction to Data Science (Cisco) |
+| [Software Engineering](software-engineering/) | Python Essentials 2 (Cisco), Scientific Computing with Python (freeCodeCamp) |
+| [Cybersecurity](cybersecurity/) | 13 Ethical Hacking courses (Ethical Hacking University) |
+| [Professional Development](professional-development/) | CPD Workshop – AI-Driven Engineering (NEU), Introduction to Customer Service |
+
 
 Each entry will include:
 

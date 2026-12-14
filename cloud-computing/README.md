@@ -17,7 +17,9 @@ Professional certifications and credentials in:
 
 ## Certifications
 
-Certificates will be documented here.
+| Certification | Issuer | Date | Verification | File |
+|---|---|---|---|---|
+| Cloud Computing Fundamentals | IBM SkillsBuild | 14 Dec 2026 | [Credly](https://www.credly.com/badges/a5c78610-330a-4938-943b-c49cf55a68b3) | [View](certificates/IBM_SkillsBuild_Cloud_Computing_Fundamentals.pdf) |
 
 ## Practical Experience
 

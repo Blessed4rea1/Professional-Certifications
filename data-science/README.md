@@ -16,7 +16,9 @@ Professional certifications and credentials in:
 
 ## Certifications
 
-Certificates will be documented here.
+| Certification | Issuer | Date | Verification | File |
+|---|---|---|---|---|
+| Introduction to Data Science | Cisco Networking Academy | 19 Nov 2026 | Cert ID 6559ccc4-e9d9-4f89-9b2c-ff9382624b7e | [View](certificates/Cisco_Introduction_to_Data_Science.pdf) |
 
 ## Practical Skills
 

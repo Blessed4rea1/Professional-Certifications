@@ -18,7 +18,10 @@ Areas of development include:
 
 ## Certifications
 
-Certificates will be documented here.
+| Certification | Issuer | Date | Verification | File |
+|---|---|---|---|---|
+| CPD Workshop: AI-Driven Engineering Education & Intelligent Control Systems Design (Attendance) | Scientific Association of Mechatronics Engineering Students, Near East University | 11 Jun 2026 | — | [View](certificates/CPD_AI_Driven_Engineering_Workshop_NEU.pdf) |
+| Introduction to Customer Service | Community Campus | 29 Dec 2023 | ID 1179332835AM | [View](certificates/Community_Campus_Introduction_to_Customer_Service.pdf) |
 
 ## Professional Objectives
 
